@@ -1,9 +1,9 @@
 {
-    "name": "luchi-fer/afip0.8.0.php",
+    "name": "facugrab00/afip-sdk",
     "type": "library",
-    "description": "Libreria para usar los Web Services de AFIP (Argentina) ",
-    "keywords": ["afip","facturacion-electronica","gratis","soap","cae","padron","contribuyente","libreria"],
-    "homepage": "https://github.com/Luchi-Fer/Afip0.8.0.git",
+    "description": "Libreria para usar los Web Services de AFIP/ARCA (Argentina)",
+    "keywords": ["afip","arca","facturacion-electronica","soap","cae","padron","contribuyente","libreria"],
+    "homepage": "https://github.com/FacuGrab00/afip-sdk",
     "license": "MIT",
     "require": {
         "php": ">=5.3.3"
